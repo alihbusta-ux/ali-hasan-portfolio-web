@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Ali Hasan Al Busta's student portfolio. Game projects, Windows automation, home labs, local AI and school achievements.">
+  <title>Ali Hasan Al Busta | Portfolio</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap shell">
+      <a class="brand" href="#home" aria-label="Ali Hasan Al Busta, home"><span class="brand-mark">AHB</span><span class="brand-name">Ali Hasan</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#lab">Lab</a><a href="#awards">Awards</a><a class="mobile-contact" href="#contact">Contact</a>
+      </nav>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="shell hero-content">
+        <div class="hero-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BAHRAIN <span class="eyebrow-divider">/</span> IT STUDENT</p>
+        <h1 id="hero-title">Ali Hasan<br><span>Al Busta</span></h1>
+        <p class="hero-description">IT student · Home labs · Local AI</p>
+        <p class="hero-bio">I use AI tools to explore game creation, Windows automation and self-hosted systems on my own hardware.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View projects <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        </div>
+        <div class="terminal" aria-label="A summary of my projects">
+          <div class="terminal-bar"><span class="terminal-dots"><i></i><i></i><i></i></span><span>ali@bahrain: ~</span></div>
+          <div class="terminal-body">
+            <div class="terminal-line"><b>$</b> whoami</div><div class="terminal-output">ali_hasan_al_busta</div>
+            <div class="terminal-line"><b>$</b> cat focus.txt</div><div class="terminal-output">IT · self-hosting · local AI</div>
+            <div class="terminal-line"><b>$</b> ls projects/</div><div class="terminal-output">orbital-strike/ &nbsp; pc-control/<br>casaos/ &nbsp; local-ai/ &nbsp; lathe-sim/</div>
+            <div class="terminal-line"><b>$</b> <span class="terminal-cursor"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="shell hero-bottom"><a class="scroll-cue" href="#about"><span class="scroll-line"></span> Scroll to explore</a></div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="shell about-layout">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 01 / ABOUT</p><h2>About me</h2></div>
+        <div class="about-copy">
+          <p>I’m a first-year industrial secondary student in Bahrain. I like setting up systems, experimenting with AI tools and turning ideas into working projects with AI assistance.</p>
+          <div class="fact-row"><div><span class="fact-label">School</span><strong>Al-Jaberiya Secondary Technical School</strong></div><div><span class="fact-label">Track</span><strong>IT</strong></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="shell">
+        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SELECTED WORK</p><h2>Projects</h2></div><p>Games, automation and systems experiments.</p></div>
+        <article class="featured-project">
+          <div class="feature-art"><img src="game.jpg" alt="Concept illustration of spaceships orbiting a planet" loading="lazy"><span class="art-label">CONCEPT ART</span></div>
+          <div class="feature-copy"><p class="project-type">GAME PROJECT <span>·</span> FEATURED</p><h3>Orbital Strike</h3><p>A multiplayer spaceship game where players defend their hangars and attack opposing bases. It received first place at Math Expo.</p>
+            <div class="card-actions"><button class="text-button" data-project="orbital">Project details <span aria-hidden="true">↗</span></button><a href="https://orbital-strike-the-learning-game.onrender.com/" target="_blank" rel="noopener noreferrer">Play game ↗</a></div>
+          </div>
+        </article>
+        <div class="project-grid">
+          <article class="project-card"><div class="card-art"><img src="mcp.svg" alt="Illustrated MCP tool inventory" loading="lazy"></div><div class="card-copy"><p class="project-type">WINDOWS AUTOMATION</p><h3>PC Control MCP Server</h3><p>An Antigravity-assisted server exposing 18 desktop automation tools with an emergency stop.</p><button class="text-button" data-project="mcp">Project details <span aria-hidden="true">↗</span></button></div></article>
+          <article class="project-card"><div class="card-art"><img src="lab.svg" alt="Illustration of a laptop and a separate phone" loading="lazy"></div><div class="card-copy"><p class="project-type">SELF-HOSTING</p><h3>CasaOS Home Lab</h3><p>A private cloud on an old laptop, with Tailscale remote access and a separate Homedroid phone server.</p><button class="text-button" data-project="lab">Project details <span aria-hidden="true">↗</span></button></div></article>
+          <article class="project-card"><div class="card-art"><img src="ai.svg" alt="Illustration of a GPU for local inference" loading="lazy"></div><div class="card-copy"><p class="project-type">LOCAL AI</p><h3>Local AI Experiments</h3><p>Running models with Ollama on a PC GPU and exploring local AI on a Redmi Note 11.</p><button class="text-button" data-project="ai">Project details <span aria-hidden="true">↗</span></button></div></article>
+          <article class="project-card"><div class="card-art"><img src="lathe.svg" alt="Concept illustration of a lathe machine" loading="lazy"></div><div class="card-copy"><p class="project-type">SIMULATION</p><h3>Lathe Machine Simulator</h3><p>A lathe simulation game, with its repository available on GitHub.</p><button class="text-button" data-project="lathe">Project details <span aria-hidden="true">↗</span></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab" class="section lab-section">
+      <div class="shell">
+        <p class="eyebrow"><span class="eyebrow-line"></span> 03 / SYSTEMS</p><h2>Home lab</h2>
+        <div class="lab-grid">
+          <article><span class="lab-number">01</span><p class="project-type">OLD LAPTOP</p><h3>CasaOS</h3><p>Standalone private cloud for files and self-hosted services. Tailscale handles remote access.</p></article>
+          <article><span class="lab-number">02</span><p class="project-type">REDMI NOTE 11</p><h3>Homedroid</h3><p>A separate Android server. It runs independently of the CasaOS instance.</p></article>
+          <article><span class="lab-number">03</span><p class="project-type">PC GPU + REDMI</p><h3>Local AI</h3><p>Ollama on a PC GPU and local AI experiments on the phone.</p></article>
+        </div>
+        <div class="tool-strip"><span class="fact-label">AI tools I use</span><div class="chips"><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>DeepSeek</span><span>Perplexity</span><span>GitHub Copilot</span><span>Hermes</span><span>Antigravity</span><span>Ollama</span><span>llama.cpp</span></div></div>
+      </div>
+    </section>
+
+    <section id="awards" class="section awards-section">
+      <div class="shell">
+        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> 04 / SCHOOL RECORD</p><h2>Awards &amp; certificates</h2></div><p>Select a certificate to view it larger.</p></div>
+        <div id="certificate-grid" class="certificate-grid"></div>
+        <noscript><p>Enable JavaScript to view the certificate gallery.</p></noscript>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="shell contact-layout"><div><p class="eyebrow"><span class="eyebrow-line"></span> 05 / CONTACT</p><h2>Get in touch</h2><p>For project questions or collaboration ideas, you can reach me by email.</p></div>
+        <div class="contact-links"><a href="mailto:ali.h.busta@gmail.com"><span>Email</span><strong>ali.h.busta@gmail.com ↗</strong></a><a href="https://github.com/alihbusta-ux" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/alihbusta-ux ↗</strong></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell"><span>Ali Hasan Al Busta</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Close dialog">×</button><div id="dialog-content"></div></div>
+  </dialog>
+</body>
+</html>

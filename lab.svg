@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430">
+ <defs><radialGradient id="bg"><stop stop-color="#224c45"/><stop offset="1" stop-color="#090b10"/></radialGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#24232a"/><stop offset="1" stop-color="#101118"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#47434a"/><stop offset="1" stop-color="#181a22"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0h900v430H0z"/><ellipse cx="463" cy="356" rx="340" ry="25" fill="#050507" opacity=".7"/>
+ <path d="M125 82 553 48 579 262 147 300z" fill="#2d2c35" stroke="#486b65" stroke-width="3"/><path d="M139 96 539 65 560 247 159 281z" fill="url(#screen)" stroke="#48ffde" stroke-width="2"/>
+ <path d="M159 281 579 262 704 303 274 350z" fill="url(#metal)" stroke="#48434a" stroke-width="2"/><path d="M274 350 704 303 702 317 275 366z" fill="#171921" stroke="#48434a" stroke-width="2"/>
+ <path d="M173 292 568 273 645 297 252 335z" fill="#17191f" stroke="#54505a"/><g stroke="#48454d" stroke-width="2" opacity=".9"><path d="M190 297 579 279M210 306 596 286M229 315 614 293M249 325 632 300"/><path d="M219 291 294 327M264 289 338 323M309 287 381 319M354 285 424 315M399 283 468 311M444 281 511 307M489 279 554 303M534 276 597 299"/></g>
+ <path d="M310 112 362 108 365 123 312 127z" fill="#48ffde"/><g stroke="#4e625e" stroke-width="3"><path d="M175 146 520 118M180 167 523 139M183 188 525 160M187 209 529 181M190 230 531 202"/></g>
+ <rect x="657" y="99" width="119" height="221" rx="17" fill="#292a33" stroke="#4e5a58" stroke-width="3"/><rect x="665" y="110" width="103" height="196" rx="11" fill="#101218" stroke="#48ffde" stroke-width="2"/><rect x="701" y="116" width="31" height="4" rx="2" fill="#48424a"/>
+ <g fill="#29252b"><rect x="676" y="139" width="81" height="24" rx="4"/><rect x="676" y="173" width="81" height="24" rx="4"/><rect x="676" y="207" width="81" height="24" rx="4"/><rect x="676" y="241" width="81" height="24" rx="4"/></g><circle cx="716" cy="292" r="4" fill="#48ffde"/>
+ <g font-family="Consolas,monospace" font-size="13" fill="#c8b9b1"><text x="322" y="395">CASAOS</text><text x="674" y="350">HOMEDROID</text></g>
+</svg>

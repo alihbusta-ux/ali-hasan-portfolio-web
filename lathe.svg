@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430">
+ <defs><radialGradient id="bg"><stop stop-color="#1f4942"/><stop offset="1" stop-color="#090b10"/></radialGradient><linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#55505a"/><stop offset="1" stop-color="#24252e"/></linearGradient><linearGradient id="shaft" x2="0" y2="1"><stop stop-color="#95bdb6"/><stop offset=".45" stop-color="#b9e9e0"/><stop offset="1" stop-color="#5b7671"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0h900v430H0z"/><ellipse cx="454" cy="350" rx="348" ry="25" fill="#050507" opacity=".7"/>
+ <path d="M103 262 590 164 797 237 312 350z" fill="url(#metal)" stroke="#504951" stroke-width="3"/><path d="M312 350 797 237 797 274 312 387z" fill="#191b24" stroke="#454049" stroke-width="3"/><path d="M103 262 312 350 312 387 103 298z" fill="#252630" stroke="#454049" stroke-width="3"/>
+ <g stroke="#48ffde" stroke-width="4"><path d="M162 269 599 180M200 284 637 194"/></g>
+ <path d="M120 149 240 123 321 153 200 183z" fill="#46434a" stroke="#555059" stroke-width="2"/><path d="M120 149 200 183 200 287 120 253z" fill="#262832" stroke="#48434b" stroke-width="2"/><path d="M200 183 321 153 321 256 200 287z" fill="url(#metal)" stroke="#48434b" stroke-width="2"/>
+ <ellipse cx="318" cy="207" rx="32" ry="38" fill="#171920" stroke="#48ffde" stroke-width="3"/><ellipse cx="318" cy="207" rx="19" ry="24" fill="#45444c" stroke="#525c5a" stroke-width="2"/>
+ <path d="M320 197 532 157 538 180 322 220z" fill="url(#shaft)" stroke="#8eb9b1" stroke-width="2"/>
+ <path d="M550 167 628 151 673 167 594 184z" fill="#49454b" stroke="#504951" stroke-width="2"/><path d="M594 184 673 167 673 228 594 247z" fill="#292b35" stroke="#48434b" stroke-width="2"/><path d="M550 167 594 184 594 247 550 229z" fill="#21232c" stroke="#48434b" stroke-width="2"/>
+ <path d="M435 248 493 236 532 250 471 265z" fill="#48ffde" stroke="#388d7e" stroke-width="2"/><path d="M456 240 478 235 492 240 470 246z" fill="#5d5558"/>
+ <g fill="#48ffde"><circle cx="222" cy="239" r="8"/><circle cx="242" cy="235" r="5"/></g><text x="290" y="415" fill="#a89b95" font-family="Consolas,monospace" font-size="13">LATHE / CONCEPT ILLUSTRATION</text>
+</svg>
